@@ -3,12 +3,10 @@
     (Muse space: sw.js). All paths are resolved relative
    to the site root derived from this file's own location, never "/".
    Bump CACHE_VERSION whenever the page or its files change. */
-var CACHE_VERSION = "jiejie-pouch-v1";
+var CACHE_VERSION = "jiejie-pouch-v2";
 
 var swUrl = new URL(self.location.href);
-var ROOT = swUrl.pathname.endsWith("/sw.js")
-  ? new URL("../", swUrl)
-  : new URL("./", swUrl);
+var ROOT = new URL("./", swUrl);
 
 /* Both layouts are listed; entries that 404 in the current layout are
    skipped individually so install never fails because of them. */
